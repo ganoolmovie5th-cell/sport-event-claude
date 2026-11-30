@@ -2,7 +2,7 @@
 
 Platform informasi jadwal event olahraga di Indonesia dari 2026 hingga 2030. Update otomatis harian via scraper.
 
-**Tech Stack:** Next.js 15 · TypeScript · Tailwind CSS 4 · Python (scraper) · Vercel
+**Tech Stack:** Next.js 16 · TypeScript · Tailwind CSS 4 · Python (scraper) · Vercel
 
 **Live:** [sport-event.web.id](https://www.sport-event.web.id)
 
@@ -14,7 +14,7 @@ Platform informasi jadwal event olahraga di Indonesia dari 2026 hingga 2030. Upd
 - Map clustering (event locations by city)
 - Detail event (tanggal, venue, harga, link tiket, JSON-LD schema)
 - Kalender bulanan dengan navigasi tahun
-- Semi-auto scraper harian (7 sumber, GitHub Actions 02:00 WIB)
+- Semi-auto scraper harian (11 sumber, GitHub Actions 02:00 WIB)
 - Auto-update PR untuk HIGH confidence events
 - SEO (sitemap, robots.txt, structured data Event schema)
 - GTM analytics
@@ -42,7 +42,7 @@ src/
   components/             → Navbar, Footer, EventCard, FilterBar, CalendarView, Hero, Stats
   lib/
     data.ts               → Static data (50+ events)
-scraper.py                → Scrape 7 sumber olahraga
+scraper.py                → Scrape 11 sumber olahraga
 auto_updater.py           → Inject HIGH confidence ke data.ts
 email_reporter.py         → Kirim HTML report via Gmail
 .github/workflows/
