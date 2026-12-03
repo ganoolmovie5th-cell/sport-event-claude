@@ -40,6 +40,7 @@ export default function Footer() {
               <Link href="/events" className="block text-text-muted hover:text-primary-light text-sm transition-colors duration-300">Semua Event</Link>
               <Link href="/calendar" className="block text-text-muted hover:text-primary-light text-sm transition-colors duration-300">Kalender</Link>
               <Link href="/about" className="block text-text-muted hover:text-primary-light text-sm transition-colors duration-300">Tentang</Link>
+              <Link href="/privasi" className="block text-text-muted hover:text-primary-light text-sm transition-colors duration-300">Kebijakan Privasi</Link>
             </div>
           </div>
 

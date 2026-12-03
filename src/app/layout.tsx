@@ -31,6 +31,11 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'id_ID',
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SportEvent ID - Jadwal Event Olahraga Indonesia 2026-2030',
+    description: 'Platform informasi jadwal lengkap event olahraga di Indonesia dari 2026 hingga 2030.',
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
