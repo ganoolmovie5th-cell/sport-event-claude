@@ -29,6 +29,9 @@ export default function PrivasiPage() {
           <p className="text-text-muted text-sm leading-relaxed mt-3">
             Kamu bisa menolak atau menghapus cookie lewat pengaturan browser. Situs tetap bisa dipakai tanpa cookie.
           </p>
+          <p className="text-text-muted text-sm leading-relaxed mt-3">
+            Pilihan tema tampilan disimpan di localStorage browser dan tidak dikirim ke server kami. Ikon penanda di peta dimuat dari unpkg.com, sehingga alamat IP kamu terlihat oleh layanan tersebut.
+          </p>
         </section>
         <section className="glass rounded-2xl p-6 sm:p-8">
           <h2 className="text-lg font-semibold text-text mb-2">Kontak</h2>
