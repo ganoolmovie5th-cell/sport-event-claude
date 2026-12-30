@@ -12,6 +12,7 @@ export default function Navbar({ onSearchOpen }: { onSearchOpen?: () => void }) 
 
   useEffect(() => {
     const saved = (localStorage.getItem('theme') as 'dark' | 'light') || 'dark';
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- client-only init, avoids SSR hydration mismatch
     setTheme(saved);
     document.documentElement.setAttribute('data-theme', saved);
   }, []);

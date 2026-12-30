@@ -26,6 +26,7 @@ export default function SearchModal({ open, onClose }: { open: boolean; onClose:
 
   useEffect(() => {
     if (open) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- client-only init, avoids SSR hydration mismatch
       setQuery('');
       setTimeout(() => inputRef.current?.focus(), 50);
     }

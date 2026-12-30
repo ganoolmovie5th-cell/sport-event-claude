@@ -62,3 +62,13 @@ email_reporter.py         → Kirim HTML report via Gmail
 ## License
 
 MIT
+
+## QA
+
+```bash
+./node_modules/.bin/tsc --noEmit
+npm run lint
+npm run build
+```
+
+Client-only init effects carry a per-line `eslint-disable react-hooks/set-state-in-effect` with a reason.

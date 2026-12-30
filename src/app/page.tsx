@@ -2,7 +2,7 @@ import HeroSection from '@/components/HeroSection';
 import StatsSection from '@/components/StatsSection';
 import EventCard from '@/components/EventCard';
 import { getUpcomingEvents } from '@/lib/data';
-import { SITE_URL, OG_IMAGE, eventJsonLd } from '@/lib/eventJsonLd';
+import { SITE_URL, eventJsonLd } from '@/lib/eventJsonLd';
 import Link from 'next/link';
 
 // The homepage carried no structured data at all, so Rich Results reported

@@ -30,6 +30,7 @@ export default function CountdownTimer({ startDate, endDate }: { startDate: stri
   const [timeLeft, setTimeLeft] = useState<'ongoing' | 'finished' | TimeLeft | null>(null);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- client-only init, avoids SSR hydration mismatch
     setTimeLeft(getTimeLeft(startDate, endDate));
     const id = setInterval(() => setTimeLeft(getTimeLeft(startDate, endDate)), 1000);
     return () => clearInterval(id);

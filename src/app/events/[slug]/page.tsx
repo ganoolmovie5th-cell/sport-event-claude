@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { events, getEventBySlug, formatDate, SPORT_EMOJI, SPORT_LABELS } from '@/lib/data';
 import { googleCalendarUrl } from '@/lib/googleCalendar';
 import CountdownTimer from '@/components/CountdownTimer';
-import { SITE_URL, eventJsonLd } from '@/lib/eventJsonLd';
+import { eventJsonLd } from '@/lib/eventJsonLd';
 
 export function generateStaticParams() {
   return events.map((e) => ({ slug: e.slug }));
