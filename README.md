@@ -66,9 +66,12 @@ MIT
 ## QA
 
 ```bash
+npm test
 ./node_modules/.bin/tsc --noEmit
 npm run lint
 npm run build
 ```
 
 Client-only init effects carry a per-line `eslint-disable react-hooks/set-state-in-effect` with a reason.
+
+Tes (vitest): integritas data event, `googleCalendarUrl` (tanggal akhir eksklusif, lokasi dari data), `eventJsonLd`, helper tanggal.

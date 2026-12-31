@@ -1017,7 +1017,8 @@ export function getEventBySlug(slug: string): SportEvent | undefined {
 }
 
 export function getUpcomingEvents(): SportEvent[] {
-  const now = new Date().toISOString().split('T')[0];
+  // Hari ini menurut WIB (toISOString memakai UTC dan mundur sehari sebelum 07:00 WIB).
+  const now = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' });
   return events.filter((e) => e.startDate >= now).sort((a, b) => a.startDate.localeCompare(b.startDate));
 }
 
@@ -1026,7 +1027,7 @@ export function getAllCities(): string[] {
 }
 
 export function getAllYears(): number[] {
-  return [...new Set(events.map((e) => new Date(e.startDate).getFullYear()))].sort();
+  return [...new Set(events.map((e) => new Date(e.startDate).getUTCFullYear()))].sort((a, b) => a - b);
 }
 
 export function getAllSports(): Sport[] {
@@ -1039,6 +1040,7 @@ export function getAllOrganizers(): string[] {
 
 export function formatDate(dateStr: string): string {
   return new Date(dateStr).toLocaleDateString('id-ID', {
+    timeZone: 'UTC',
     day: 'numeric',
     month: 'long',
     year: 'numeric',
@@ -1047,6 +1049,7 @@ export function formatDate(dateStr: string): string {
 
 export function formatDateShort(dateStr: string): string {
   return new Date(dateStr).toLocaleDateString('id-ID', {
+    timeZone: 'UTC',
     day: 'numeric',
     month: 'short',
   });

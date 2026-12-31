@@ -85,7 +85,6 @@ export function eventJsonLd(event: SportEvent) {
           lowPrice: range.low,
           highPrice: range.high,
           availability,
-          validFrom: event.startDate,
         }
       : {
           '@type': 'Offer',
@@ -93,7 +92,6 @@ export function eventJsonLd(event: SportEvent) {
           price: 0,
           priceCurrency: 'IDR',
           availability,
-          validFrom: event.startDate,
           ...(event.priceRange && { description: event.priceRange }),
         },
   };
